@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+scipy
+scikit-learn
+networkx
+pyvis
+stix2
+python-Levenshtein
+python-whois
